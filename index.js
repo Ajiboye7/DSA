@@ -364,7 +364,7 @@ function merge(leftArray, rightArray) {
 
   return [...sortedArray, ...leftArray, ...rightArray];
 }
-//console.log(mergeSort([8, 20, -2, 4, 7, -6, 0, 8, 4]));
+//console.log(mergeSort([8, 20, -2, 4, 7, -6, 0, 8, 4,55]));
 
 function cartesianProduct(arr1, arr2) {
   const result = [];
@@ -401,7 +401,7 @@ function towerOfHanoi(n, source, auxiliary, destination) {
   towerOfHanoi(n - 1, auxiliary, source, destination);
 }
 
-towerOfHanoi(5, 'A', 'B', 'C','D');
+towerOfHanoi(3, 'A', 'B', 'C', 'D');
 
 // DATA STRUCTURE
 //ARRAY
